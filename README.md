@@ -43,5 +43,5 @@
   <img alt="Bash" src="https://img.shields.io/badge/-%20Bash%20-%20black?style=plastic&logo=gnubash">
   <img alt="Git" src="https://img.shields.io/badge/-%20Git%20-%20orange?style=plastic&logo=git&logoColor=white">
   <img alt="Just" src="https://img.shields.io/badge/-%20Just%20-%20gray?style=plastic&logo=just&logoColor=white">
-  <img alt="Arch Linux" src="https://img.shields.io/badge/-%20Arch%20Linux%20-%20blue?style=plastic&logo=archlinux&logoColor=white">
+  <img alt="Fedora" src="https://img.shields.io/badge/-%20Fedora%20-%20%234596ed?style=plastic&logo=fedora&logoColor=white">
 </div>
